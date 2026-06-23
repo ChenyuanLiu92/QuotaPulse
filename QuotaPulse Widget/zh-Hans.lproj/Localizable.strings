@@ -1,0 +1,10 @@
+"Codex" = "Codex";
+"%@ left" = "剩余 %@";
+"%@ remaining" = "剩余 %@";
+"No saved data" = "没有保存数据";
+"Stale data" = "数据已过期";
+"Updated %@" = "%@更新";
+"Codex not connected" = "Codex 未连接";
+"Codex %@ left" = "Codex 剩余 %@";
+"QuotaPulse" = "QuotaPulse";
+"Shows the lowest saved Codex quota." = "显示已保存的 Codex 最低额度。";

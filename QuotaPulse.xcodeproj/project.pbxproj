@@ -1,0 +1,1098 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D70A522B2FE3E0BC001DC109 /* QuotaPulse Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = D70A522A2FE3E0BC001DC109 /* QuotaPulse Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D70A53012FE4B000001DC109 /* QuotaPulse Widget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = D70A53002FE4B000001DC109 /* QuotaPulse Widget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		D70A54012FE50000001DC109 /* QuotaPulse iOS Widget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = D70A54002FE50000001DC109 /* QuotaPulse iOS Widget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D70A522C2FE3E0BC001DC109 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D70A521E2FE3E0BC001DC109 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D70A52292FE3E0BC001DC109;
+			remoteInfo = "QuotaPulse Watch App";
+		};
+		D70A523A2FE3E0BD001DC109 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D70A521E2FE3E0BC001DC109 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D70A52292FE3E0BC001DC109;
+			remoteInfo = "QuotaPulse Watch App";
+		};
+		D70A52442FE3E0BD001DC109 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D70A521E2FE3E0BC001DC109 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D70A52292FE3E0BC001DC109;
+			remoteInfo = "QuotaPulse Watch App";
+		};
+		D70A53022FE4B000001DC109 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D70A521E2FE3E0BC001DC109 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D70A53062FE4B000001DC109;
+			remoteInfo = "QuotaPulse Widget";
+		};
+		D70A54022FE50000001DC109 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D70A521E2FE3E0BC001DC109 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D70A54122FE50000001DC109;
+			remoteInfo = "QuotaPulse iOS Widget";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D70A52502FE3E0BD001DC109 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				D70A522B2FE3E0BC001DC109 /* QuotaPulse Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D70A53032FE4B000001DC109 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D70A53012FE4B000001DC109 /* QuotaPulse Widget.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D70A54032FE50000001DC109 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D70A54012FE50000001DC109 /* QuotaPulse iOS Widget.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		D70A52242FE3E0BC001DC109 /* QuotaPulse.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QuotaPulse.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D70A522A2FE3E0BC001DC109 /* QuotaPulse Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "QuotaPulse Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D70A52392FE3E0BD001DC109 /* QuotaPulse Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "QuotaPulse Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D70A52432FE3E0BD001DC109 /* QuotaPulse Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "QuotaPulse Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D70A53002FE4B000001DC109 /* QuotaPulse Widget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "QuotaPulse Widget.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D70A54002FE50000001DC109 /* QuotaPulse iOS Widget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "QuotaPulse iOS Widget.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		D70A525A2FE4A000001DC109 /* Exceptions for "QuotaPulse Watch App" folder in "QuotaPulse Watch App" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = D70A52292FE3E0BC001DC109 /* QuotaPulse Watch App */;
+		};
+		D70A53042FE4B000001DC109 /* Exceptions for "QuotaPulse Widget" folder in "QuotaPulse Widget" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = D70A53062FE4B000001DC109 /* QuotaPulse Widget */;
+		};
+		D70A54042FE50000001DC109 /* Exceptions for "QuotaPulse" folder in "QuotaPulse" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = D70A52232FE3E0BC001DC109 /* QuotaPulse */;
+		};
+		D70A54062FE50000001DC109 /* Exceptions for "QuotaPulse iOS Widget" folder in "QuotaPulse iOS Widget" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = D70A54122FE50000001DC109 /* QuotaPulse iOS Widget */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		D70A522E2FE3E0BC001DC109 /* QuotaPulse Watch App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D70A525A2FE4A000001DC109 /* Exceptions for "QuotaPulse Watch App" folder in "QuotaPulse Watch App" target */,
+			);
+			path = "QuotaPulse Watch App";
+			sourceTree = "<group>";
+		};
+		D70A523C2FE3E0BD001DC109 /* QuotaPulse Watch AppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "QuotaPulse Watch AppTests";
+			sourceTree = "<group>";
+		};
+		D70A52462FE3E0BD001DC109 /* QuotaPulse Watch AppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "QuotaPulse Watch AppUITests";
+			sourceTree = "<group>";
+		};
+		D70A53052FE4B000001DC109 /* QuotaPulse Widget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D70A53042FE4B000001DC109 /* Exceptions for "QuotaPulse Widget" folder in "QuotaPulse Widget" target */,
+			);
+			path = "QuotaPulse Widget";
+			sourceTree = "<group>";
+		};
+		D70A54072FE50000001DC109 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		D70A54082FE50000001DC109 /* QuotaPulse */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D70A54042FE50000001DC109 /* Exceptions for "QuotaPulse" folder in "QuotaPulse" target */,
+			);
+			path = QuotaPulse;
+			sourceTree = "<group>";
+		};
+		D70A54092FE50000001DC109 /* QuotaPulse iOS Widget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D70A54062FE50000001DC109 /* Exceptions for "QuotaPulse iOS Widget" folder in "QuotaPulse iOS Widget" target */,
+			);
+			path = "QuotaPulse iOS Widget";
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D70A52272FE3E0BC001DC109 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D70A52362FE3E0BD001DC109 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D70A52402FE3E0BD001DC109 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D70A53072FE4B000001DC109 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D70A54102FE50000001DC109 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D70A54152FE50000001DC109 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D70A521D2FE3E0BC001DC109 = {
+			isa = PBXGroup;
+			children = (
+				D70A54082FE50000001DC109 /* QuotaPulse */,
+				D70A54072FE50000001DC109 /* Shared */,
+				D70A522E2FE3E0BC001DC109 /* QuotaPulse Watch App */,
+				D70A53052FE4B000001DC109 /* QuotaPulse Widget */,
+				D70A54092FE50000001DC109 /* QuotaPulse iOS Widget */,
+				D70A523C2FE3E0BD001DC109 /* QuotaPulse Watch AppTests */,
+				D70A52462FE3E0BD001DC109 /* QuotaPulse Watch AppUITests */,
+				D70A52252FE3E0BC001DC109 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D70A52252FE3E0BC001DC109 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D70A52242FE3E0BC001DC109 /* QuotaPulse.app */,
+				D70A522A2FE3E0BC001DC109 /* QuotaPulse Watch App.app */,
+				D70A53002FE4B000001DC109 /* QuotaPulse Widget.appex */,
+				D70A54002FE50000001DC109 /* QuotaPulse iOS Widget.appex */,
+				D70A52392FE3E0BD001DC109 /* QuotaPulse Watch AppTests.xctest */,
+				D70A52432FE3E0BD001DC109 /* QuotaPulse Watch AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D70A52232FE3E0BC001DC109 /* QuotaPulse */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D70A52512FE3E0BD001DC109 /* Build configuration list for PBXNativeTarget "QuotaPulse" */;
+			buildPhases = (
+				D70A54112FE50000001DC109 /* Sources */,
+				D70A54102FE50000001DC109 /* Frameworks */,
+				D70A52222FE3E0BC001DC109 /* Resources */,
+				D70A54032FE50000001DC109 /* Embed App Extensions */,
+				D70A52502FE3E0BD001DC109 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D70A522D2FE3E0BC001DC109 /* PBXTargetDependency */,
+				D70A54162FE50000001DC109 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D70A54072FE50000001DC109 /* Shared */,
+				D70A54082FE50000001DC109 /* QuotaPulse */,
+			);
+			name = QuotaPulse;
+			packageProductDependencies = (
+			);
+			productName = QuotaPulse;
+			productReference = D70A52242FE3E0BC001DC109 /* QuotaPulse.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D70A52292FE3E0BC001DC109 /* QuotaPulse Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D70A524D2FE3E0BD001DC109 /* Build configuration list for PBXNativeTarget "QuotaPulse Watch App" */;
+			buildPhases = (
+				D70A52262FE3E0BC001DC109 /* Sources */,
+				D70A52272FE3E0BC001DC109 /* Frameworks */,
+				D70A52282FE3E0BC001DC109 /* Resources */,
+				D70A53032FE4B000001DC109 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D70A530A2FE4B000001DC109 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D70A522E2FE3E0BC001DC109 /* QuotaPulse Watch App */,
+				D70A54072FE50000001DC109 /* Shared */,
+			);
+			name = "QuotaPulse Watch App";
+			packageProductDependencies = (
+			);
+			productName = "QuotaPulse Watch App";
+			productReference = D70A522A2FE3E0BC001DC109 /* QuotaPulse Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D70A52382FE3E0BD001DC109 /* QuotaPulse Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D70A52542FE3E0BD001DC109 /* Build configuration list for PBXNativeTarget "QuotaPulse Watch AppTests" */;
+			buildPhases = (
+				D70A52352FE3E0BD001DC109 /* Sources */,
+				D70A52362FE3E0BD001DC109 /* Frameworks */,
+				D70A52372FE3E0BD001DC109 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D70A523B2FE3E0BD001DC109 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D70A523C2FE3E0BD001DC109 /* QuotaPulse Watch AppTests */,
+			);
+			name = "QuotaPulse Watch AppTests";
+			packageProductDependencies = (
+			);
+			productName = "QuotaPulse Watch AppTests";
+			productReference = D70A52392FE3E0BD001DC109 /* QuotaPulse Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D70A52422FE3E0BD001DC109 /* QuotaPulse Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D70A52572FE3E0BD001DC109 /* Build configuration list for PBXNativeTarget "QuotaPulse Watch AppUITests" */;
+			buildPhases = (
+				D70A523F2FE3E0BD001DC109 /* Sources */,
+				D70A52402FE3E0BD001DC109 /* Frameworks */,
+				D70A52412FE3E0BD001DC109 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D70A52452FE3E0BD001DC109 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D70A52462FE3E0BD001DC109 /* QuotaPulse Watch AppUITests */,
+			);
+			name = "QuotaPulse Watch AppUITests";
+			packageProductDependencies = (
+			);
+			productName = "QuotaPulse Watch AppUITests";
+			productReference = D70A52432FE3E0BD001DC109 /* QuotaPulse Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		D70A53062FE4B000001DC109 /* QuotaPulse Widget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D70A53102FE4B000001DC109 /* Build configuration list for PBXNativeTarget "QuotaPulse Widget" */;
+			buildPhases = (
+				D70A53082FE4B000001DC109 /* Sources */,
+				D70A53072FE4B000001DC109 /* Frameworks */,
+				D70A53092FE4B000001DC109 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D70A53052FE4B000001DC109 /* QuotaPulse Widget */,
+			);
+			name = "QuotaPulse Widget";
+			packageProductDependencies = (
+			);
+			productName = "QuotaPulse Widget";
+			productReference = D70A53002FE4B000001DC109 /* QuotaPulse Widget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		D70A54122FE50000001DC109 /* QuotaPulse iOS Widget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D70A54192FE50000001DC109 /* Build configuration list for PBXNativeTarget "QuotaPulse iOS Widget" */;
+			buildPhases = (
+				D70A54142FE50000001DC109 /* Sources */,
+				D70A54152FE50000001DC109 /* Frameworks */,
+				D70A54132FE50000001DC109 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D70A54092FE50000001DC109 /* QuotaPulse iOS Widget */,
+			);
+			name = "QuotaPulse iOS Widget";
+			packageProductDependencies = (
+			);
+			productName = "QuotaPulse iOS Widget";
+			productReference = D70A54002FE50000001DC109 /* QuotaPulse iOS Widget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D70A521E2FE3E0BC001DC109 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2650;
+				LastUpgradeCheck = 2650;
+				TargetAttributes = {
+					D70A52232FE3E0BC001DC109 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					D70A52292FE3E0BC001DC109 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					D70A52382FE3E0BD001DC109 = {
+						CreatedOnToolsVersion = 26.5;
+						TestTargetID = D70A52292FE3E0BC001DC109;
+					};
+					D70A52422FE3E0BD001DC109 = {
+						CreatedOnToolsVersion = 26.5;
+						TestTargetID = D70A52292FE3E0BC001DC109;
+					};
+					D70A53062FE4B000001DC109 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					D70A54122FE50000001DC109 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+				};
+			};
+			buildConfigurationList = D70A52212FE3E0BC001DC109 /* Build configuration list for PBXProject "QuotaPulse" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = D70A521D2FE3E0BC001DC109;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D70A52252FE3E0BC001DC109 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D70A52232FE3E0BC001DC109 /* QuotaPulse */,
+				D70A52292FE3E0BC001DC109 /* QuotaPulse Watch App */,
+				D70A53062FE4B000001DC109 /* QuotaPulse Widget */,
+				D70A54122FE50000001DC109 /* QuotaPulse iOS Widget */,
+				D70A52382FE3E0BD001DC109 /* QuotaPulse Watch AppTests */,
+				D70A52422FE3E0BD001DC109 /* QuotaPulse Watch AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D70A52222FE3E0BC001DC109 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D70A52282FE3E0BC001DC109 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D70A52372FE3E0BD001DC109 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D70A52412FE3E0BD001DC109 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D70A53092FE4B000001DC109 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D70A54132FE50000001DC109 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D70A52262FE3E0BC001DC109 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D70A52352FE3E0BD001DC109 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D70A523F2FE3E0BD001DC109 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D70A53082FE4B000001DC109 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D70A54112FE50000001DC109 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D70A54142FE50000001DC109 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D70A522D2FE3E0BC001DC109 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D70A52292FE3E0BC001DC109 /* QuotaPulse Watch App */;
+			targetProxy = D70A522C2FE3E0BC001DC109 /* PBXContainerItemProxy */;
+		};
+		D70A523B2FE3E0BD001DC109 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D70A52292FE3E0BC001DC109 /* QuotaPulse Watch App */;
+			targetProxy = D70A523A2FE3E0BD001DC109 /* PBXContainerItemProxy */;
+		};
+		D70A52452FE3E0BD001DC109 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D70A52292FE3E0BC001DC109 /* QuotaPulse Watch App */;
+			targetProxy = D70A52442FE3E0BD001DC109 /* PBXContainerItemProxy */;
+		};
+		D70A530A2FE4B000001DC109 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D70A53062FE4B000001DC109 /* QuotaPulse Widget */;
+			targetProxy = D70A53022FE4B000001DC109 /* PBXContainerItemProxy */;
+		};
+		D70A54162FE50000001DC109 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D70A54122FE50000001DC109 /* QuotaPulse iOS Widget */;
+			targetProxy = D70A54022FE50000001DC109 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D70A524B2FE3E0BD001DC109 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D70A524C2FE3E0BD001DC109 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		D70A524E2FE3E0BD001DC109 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "QuotaPulse Watch App/QuotaPulse Watch App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "QuotaPulse Watch App/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = QuotaPulse;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "com.example.quotapulse";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.quotapulse.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		D70A524F2FE3E0BD001DC109 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "QuotaPulse Watch App/QuotaPulse Watch App.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "QuotaPulse Watch App/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = QuotaPulse;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKCompanionAppBundleIdentifier = "com.example.quotapulse";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.quotapulse.watchkitapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		D70A52522FE3E0BD001DC109 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = QuotaPulse/QuotaPulse.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = QuotaPulse/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = QuotaPulse;
+				INFOPLIST_KEY_CFBundleLocalizations = "en zh-Hans";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.quotapulse";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D70A52532FE3E0BD001DC109 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = QuotaPulse/QuotaPulse.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = QuotaPulse/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = QuotaPulse;
+				INFOPLIST_KEY_CFBundleLocalizations = "en zh-Hans";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.quotapulse";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D70A52552FE3E0BD001DC109 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.quotapulse.watchkitapp.tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/QuotaPulse Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/QuotaPulse Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		D70A52562FE3E0BD001DC109 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.quotapulse.watchkitapp.tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/QuotaPulse Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/QuotaPulse Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		D70A52582FE3E0BD001DC109 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.quotapulse.watchkitapp.uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "QuotaPulse Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		D70A52592FE3E0BD001DC109 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.quotapulse.watchkitapp.uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "QuotaPulse Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		D70A530E2FE4B000001DC109 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = "QuotaPulse Widget/QuotaPulse Widget.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "QuotaPulse Widget/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.quotapulse.watchkitapp.widget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		D70A530F2FE4B000001DC109 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = "QuotaPulse Widget/QuotaPulse Widget.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "QuotaPulse Widget/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.quotapulse.watchkitapp.widget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		D70A54172FE50000001DC109 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = "QuotaPulse iOS Widget/QuotaPulse iOS Widget.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "QuotaPulse iOS Widget/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.quotapulse.widget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D70A54182FE50000001DC109 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = "QuotaPulse iOS Widget/QuotaPulse iOS Widget.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "QuotaPulse iOS Widget/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.example.quotapulse.widget";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D70A52212FE3E0BC001DC109 /* Build configuration list for PBXProject "QuotaPulse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D70A524B2FE3E0BD001DC109 /* Debug */,
+				D70A524C2FE3E0BD001DC109 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D70A524D2FE3E0BD001DC109 /* Build configuration list for PBXNativeTarget "QuotaPulse Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D70A524E2FE3E0BD001DC109 /* Debug */,
+				D70A524F2FE3E0BD001DC109 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D70A52512FE3E0BD001DC109 /* Build configuration list for PBXNativeTarget "QuotaPulse" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D70A52522FE3E0BD001DC109 /* Debug */,
+				D70A52532FE3E0BD001DC109 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D70A52542FE3E0BD001DC109 /* Build configuration list for PBXNativeTarget "QuotaPulse Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D70A52552FE3E0BD001DC109 /* Debug */,
+				D70A52562FE3E0BD001DC109 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D70A52572FE3E0BD001DC109 /* Build configuration list for PBXNativeTarget "QuotaPulse Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D70A52582FE3E0BD001DC109 /* Debug */,
+				D70A52592FE3E0BD001DC109 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D70A53102FE4B000001DC109 /* Build configuration list for PBXNativeTarget "QuotaPulse Widget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D70A530E2FE4B000001DC109 /* Debug */,
+				D70A530F2FE4B000001DC109 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D70A54192FE50000001DC109 /* Build configuration list for PBXNativeTarget "QuotaPulse iOS Widget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D70A54172FE50000001DC109 /* Debug */,
+				D70A54182FE50000001DC109 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D70A521E2FE3E0BC001DC109 /* Project object */;
+}
